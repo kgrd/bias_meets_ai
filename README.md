@@ -7,9 +7,7 @@ One-minute videos on how cognitive biases shape the way we work with AI, with a 
 | # | Episode | Topic | Page | Files |
 |---|---|---|---|---|
 | 0 | What are cognitive biases? | The basics, before AI: anchoring, availability, confirmation bias | [Watch and read](https://kgrd.github.io/bias_meets_ai/episodes/00-what-are-cognitive-biases/) | [folder](docs/episodes/00-what-are-cognitive-biases/) |
-| 1 | Why did the AI say yes? | Bias from three sides: the model, the user, the team | [Watch and read](https://kgrd.github.io/bias_meets_ai/episodes/01-cognitive-biases-and-ai/) | [folder](docs/episodes/01-cognitive-biases-and-ai/) |
-| 2 | Automation bias | Commission and omission errors | Coming soon | |
-| 3 | Confirmation bias | The prompt that only hears yes | Coming soon | |
+| 1 | Why did the AI say yes? | Bias from three sides: the model, the user, the team | Coming soon | |
 
 ## Repository layout
 

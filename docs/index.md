@@ -16,6 +16,10 @@ Working well with AI depends less on which tool you pick and more on how you ask
     <img src="{{ '/episodes/00-what-are-cognitive-biases/poster.jpg' | relative_url }}" alt="A wheel of fortune with numbers and a red stamp saying Answer moves">
     <div class="body"><div class="num">EPISODE 0</div><div class="t">What are cognitive biases?</div></div>
   </a>
+  <div class="card soon">
+    <div class="ph">Coming soon</div>
+    <div class="body"><div class="num">EPISODE 1</div><div class="t">Why did the AI say yes?</div></div>
+  </div>
 </div>
 
 <h2>About the series</h2>

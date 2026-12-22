@@ -5,8 +5,6 @@ title: What are cognitive biases?
 description: The basics before we add AI. Who described cognitive biases, what they are, and three everyday examples.
 duration: 70 seconds
 og_image: /assets/og-ep00.jpg
-next_url: /episodes/01-cognitive-biases-and-ai/
-next_title: "Episode 1: Why did the AI say yes?"
 ---
 
 A wheel of fortune stops on a number. Then someone asks you what share of United Nations members are African countries. The wheel has nothing to do with the question, and it still changes your answer.
@@ -66,6 +64,6 @@ Everyone uses these shortcuts, and knowing about them doesn't switch them off. A
 
 ## Next episode
 
-Episode 1 takes these shortcuts into a chat with an AI assistant and asks why it so often says yes.
+Coming soon: Episode 1 takes these shortcuts into a chat with an AI assistant and asks why it so often says yes.
 
 <small>The video's script is in [script.md](https://github.com/kgrd/bias_meets_ai/blob/main/docs/episodes/00-what-are-cognitive-biases/script.md). Maya and her supplier are illustrative.</small>
