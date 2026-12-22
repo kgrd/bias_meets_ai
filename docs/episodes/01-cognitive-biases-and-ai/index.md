@@ -5,12 +5,13 @@ title: Why did the AI say yes?
 description: Cognitive biases and AI. Bias can enter a single chat from three sides at once, through the model, the person asking, and the team that built the tool.
 duration: 61 seconds
 og_image: /assets/og-ep01.jpg
-next_title: "Episode 2: Automation bias"
+prev_url: /episodes/00-what-are-cognitive-biases/
+prev_title: "Episode 0: What are cognitive biases?"
 ---
 
 Ask an AI assistant whether your plan is solid and it will often say yes. The answer comes back quickly, it reads well, and it agrees with you. This episode looks at where that yes comes from.
 
-> New to cognitive biases? Episode 0 covers the basics without any AI: who described them, what they are, and three everyday examples (anchoring, availability and confirmation bias).
+> New to cognitive biases? [Episode 0]({{ '/episodes/00-what-are-cognitive-biases/' | relative_url }}) covers the basics without any AI: who described them, what they are, and three everyday examples (anchoring, availability and confirmation bias).
 
 ## A short recap
 

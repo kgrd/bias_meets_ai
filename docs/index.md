@@ -1,7 +1,7 @@
 ---
 layout: default
 description: One-minute videos on how cognitive biases shape the way we work with AI.
-og_image: /assets/og-ep01.jpg
+og_image: /assets/og-ep00.jpg
 ---
 <span class="kicker">Video series</span>
 <h1>Bias meets AI</h1>
@@ -12,6 +12,10 @@ Working well with AI depends less on which tool you pick and more on how you ask
 <h2 id="episodes">Episodes</h2>
 
 <div class="cards">
+  <a class="card" href="{{ '/episodes/00-what-are-cognitive-biases/' | relative_url }}">
+    <img src="{{ '/episodes/00-what-are-cognitive-biases/poster.jpg' | relative_url }}" alt="A wheel of fortune with numbers and a red stamp saying Answer moves">
+    <div class="body"><div class="num">EPISODE 0</div><div class="t">What are cognitive biases?</div></div>
+  </a>
   <a class="card" href="{{ '/episodes/01-cognitive-biases-and-ai/' | relative_url }}">
     <img src="{{ '/episodes/01-cognitive-biases-and-ai/poster.jpg' | relative_url }}" alt="A chat window with the answer Yes and a red WHY? stamp">
     <div class="body"><div class="num">EPISODE 1</div><div class="t">Why did the AI say yes?</div></div>
